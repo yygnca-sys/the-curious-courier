@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover.jpg", "query": "?shot=cover" },
+  { "name": "2-cloud-harbor.jpg", "query": "?shot=cloud" },
+  { "name": "3-reef-express.jpg", "query": "?shot=reef" },
+  { "name": "4-inspected.jpg", "query": "?shot=win" }
+]

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Curious Courier — Spot the Difference</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand"><span class="brand-mark">✉</span>
+      <div><h1>The Curious Courier</h1><p>Spot every magical alteration</p></div>
+    </div>
+    <nav id="level-tabs" aria-label="Levels"></nav>
+    <div class="hud-stats">
+      <div class="stat"><label>Score</label><strong id="score">0</strong></div>
+      <div class="stat"><label>Time</label><strong id="timer">0:00</strong></div>
+      <div class="stat combo"><label>Combo</label><strong id="combo">×1</strong></div>
+      <button id="sound-btn" class="icon-btn" title="Toggle sound (M)">♪</button>
+    </div>
+  </header>
+
+  <section id="level-head">
+    <div>
+      <div id="level-kicker">Station 01 · Easy</div>
+      <h2 id="level-title">Mushroom Mailroom</h2>
+    </div>
+    <div id="remaining-pill"><strong id="remaining">9</strong><span>LEFT TO FIND</span></div>
+    <div class="head-actions">
+      <button id="hint-btn" class="pill-btn">✦ Hint <b id="hints">3</b></button>
+      <button id="restart-btn" class="pill-btn ghost">↺ Restart</button>
+    </div>
+  </section>
+
+  <main id="boards">
+    <figure class="board-wrap">
+      <figcaption><span class="tag original">ORIGINAL</span><span class="board-note">the true postcard</span></figcaption>
+      <div class="board" id="board-left"></div>
+    </figure>
+    <div id="vs-badge">≠</div>
+    <figure class="board-wrap">
+      <figcaption><span class="tag altered">ALTERED</span><span class="board-note">magic got to this one</span></figcaption>
+      <div class="board" id="board-right"></div>
+    </figure>
+  </main>
+
+  <footer id="progress-bar">
+    <div id="stamps"></div>
+    <p id="status-line">Click a difference on either postcard. Arrow keys + Enter work too · H = hint</p>
+  </footer>
+
+  <div id="toast" role="status"></div>
+
+  <div id="win-overlay" hidden>
+    <div class="win-card">
+      <div class="stamp-seal">INSPECTED<br>✓ APPROVED</div>
+      <h2 id="win-title">Station cleared!</h2>
+      <p id="win-summary"></p>
+      <div id="win-stars">★★★</div>
+      <div class="win-actions">
+        <button id="win-replay" class="pill-btn ghost">Replay</button>
+        <button id="win-next" class="pill-btn primary">Next station →</button>
+      </div>
+    </div>
+  </div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
