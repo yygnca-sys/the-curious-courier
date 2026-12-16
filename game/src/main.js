@@ -208,6 +208,7 @@ function drawCursor() {
 }
 
 document.addEventListener('keydown', (e) => {
+  if (e.target.closest('button') && (e.key === 'Tab' || e.key === 'Enter' || e.key === ' ')) return;
   const step = e.shiftKey ? 48 : 20;
   const c = state.cursor;
   if (e.key === 'ArrowLeft') c.x = Math.max(20, c.x - step);
